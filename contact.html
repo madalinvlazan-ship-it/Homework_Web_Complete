@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Pufi's World</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="link">Home</a></li>
+          <li><a href="about.html" class="link">About</a></li>
+          <li><a href="contact.html" class="link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-image">
+        <img src="images/first1.jpg" alt="Puffy" />
+        <p class="text-heading-primary">
+          Sign up to receive updates on my food, training, and videos!
+        </p>
+      </section>
+
+      <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required />
+
+        <label for="topic">Category to subscribe:</label>
+        <select id="topic" name="topic">
+          <option value="food">Food</option>
+          <option value="training" selected>Training</option>
+          <option value="videos">Videos</option>
+        </select>
+
+        <label for="message"
+          >Message (what you'd like to see improved or new):</label
+        >
+        <textarea id="message" rows="4" required></textarea>
+        <div class="radio-group">
+          <label>Subscribe to newsletter:</label>
+          <input type="radio" id="subscribe-yes" name="subscribe" value="yes" />
+          <label for="subscribe-yes">Yes</label>
+          <input type="radio" id="subscribe-no" name="subscribe" value="no" />
+          <label for="subscribe-no">No</label>
+        </div>
+        <input
+          type="checkbox"
+          id="privacy-policy"
+          name="privacy-policy"
+          required />
+        <label for="privacy-policy"
+          >I have read and agree to the Privacy Policy</label
+        >
+
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </body>
+</html>
